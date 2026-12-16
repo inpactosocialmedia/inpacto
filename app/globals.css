@@ -859,7 +859,7 @@ a {
 .plans-section {
   display: grid;
   grid-template-columns: minmax(230px, .75fr) 2.25fr;
-  align-items: center;
+  align-items: start;
   gap: 38px;
   padding-top: 64px;
   padding-bottom: 72px;
@@ -933,6 +933,7 @@ a {
   position: relative;
   display: flex;
   flex-direction: column;
+  min-height: 430px;
   padding: 28px 25px;
   border: 1px solid #e8e8e8;
   border-radius: 14px;
@@ -960,12 +961,14 @@ a {
 }
 
 .plan-card h3 {
+  min-height: 60px;
   margin: 0;
   font-size: 25px;
+  line-height: 1.2;
 }
 
 .plan-description {
-  min-height: 42px;
+  min-height: 58px;
   margin: 8px 0 18px;
   color: var(--muted);
   font-size: 14px;
@@ -984,6 +987,7 @@ a {
 
 .plan-card ul {
   display: grid;
+  flex: 1;
   gap: 13px;
   margin: 0 0 24px;
   padding: 18px 0 0;
