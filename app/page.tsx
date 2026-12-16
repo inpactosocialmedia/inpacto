@@ -117,7 +117,7 @@ const siteBasePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 const plans: Plan[] = [
   {
     name: "Plano Essencial",
-    price: "R$ 300",
+    price: "R$ 300/mês",
     amount: 300,
     qrImage: `${siteBasePath}/assets/pix-basic.png`,
     description: "O essencial para começar a fortalecer sua presença digital.",
@@ -130,7 +130,7 @@ const plans: Plan[] = [
   },
   {
     name: "Plano Profissional",
-    price: "R$ 700",
+    price: "R$ 700/mês",
     amount: 700,
     qrImage: `${siteBasePath}/assets/pix-intermediario.png`,
     description: "Mais consistência e variedade para ampliar sua conexão com o público.",
@@ -144,7 +144,7 @@ const plans: Plan[] = [
   },
   {
     name: "Plano Premium",
-    price: "R$ 1.500",
+    price: "R$ 1.500/mês",
     amount: 1500,
     qrImage: `${siteBasePath}/assets/pix-premium.png`,
     description: "Uma solução completa para marcas prontas para crescer.",

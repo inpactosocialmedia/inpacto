@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
 
 :root {
   --red: #ed101b;
@@ -24,8 +24,15 @@ body {
   margin: 0;
   color: var(--ink);
   background: var(--paper);
-  font-family: "DM Sans", Arial, sans-serif;
+  font-family: "Inter", Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: "Inter", Arial, sans-serif;
 }
 
 a {
@@ -978,11 +985,12 @@ a {
 .plan-price {
   margin: 0 0 18px;
   color: var(--ink);
-  font-family: "Inter", sans-serif;
-  font-size: 20px;
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 38px;
   font-weight: 800;
   line-height: 1.2;
   letter-spacing: -.03em;
+  white-space: nowrap;
 }
 
 .plan-card ul {
@@ -1096,9 +1104,11 @@ a {
 
 .checkout-value strong {
   color: var(--ink);
-  font-family: "Inter", sans-serif;
-  font-size: 20px;
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 38px;
   font-weight: 800;
+  line-height: 1.2;
+  white-space: nowrap;
 }
 
 .checkout-features {
@@ -1510,6 +1520,11 @@ a {
 
   .plan-card {
     padding: 26px 23px;
+  }
+
+  .plan-price,
+  .checkout-value strong {
+    font-size: 36px;
   }
 
   .about-section {
