@@ -95,7 +95,7 @@ export default function PlanCheckout({ plans }: { plans: Plan[] }) {
               ×
             </button>
             <span className="dialog-eyebrow">Plano selecionado</span>
-            <h2 id="plan-details-title">Plano {selectedPlan.name}</h2>
+            <h2 id="plan-details-title">{selectedPlan.name}</h2>
             <p className="dialog-description">{selectedPlan.description}</p>
             <div className="checkout-value">
               <span>Valor do plano</span>

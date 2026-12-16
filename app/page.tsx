@@ -116,7 +116,7 @@ const siteBasePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 const plans: Plan[] = [
   {
-    name: "Basic",
+    name: "Plano Essencial",
     price: "R$ 300",
     amount: 300,
     qrImage: `${siteBasePath}/assets/pix-basic.png`,
@@ -129,7 +129,7 @@ const plans: Plan[] = [
     ],
   },
   {
-    name: "Intermediário",
+    name: "Plano Profissional",
     price: "R$ 700",
     amount: 700,
     qrImage: `${siteBasePath}/assets/pix-intermediario.png`,
@@ -143,7 +143,7 @@ const plans: Plan[] = [
     featured: true,
   },
   {
-    name: "Premium",
+    name: "Plano Premium",
     price: "R$ 1.500",
     amount: 1500,
     qrImage: `${siteBasePath}/assets/pix-premium.png`,
@@ -310,13 +310,41 @@ export default function Home() {
           <div className="section-heading plans-heading">
             <span className="red-rule" />
             <h2>Planos para sua empresa</h2>
-            <p>
-              Escolha o nível de suporte ideal. Cada plano pode ser ajustado
-              aos objetivos e à realidade da sua marca.
-            </p>
+            <p>Escolha o plano ideal para o seu negocio crescer ainda mais</p>
+            <ul className="plans-benefits">
+              <li>
+                <span className="benefit-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M12 2.5 20 6v5.5c0 5-3.4 8.8-8 10-4.6-1.2-8-5-8-10V6l8-3.5Z" />
+                    <path d="m8.5 12 2.2 2.2 4.8-5" />
+                  </svg>
+                </span>
+                <span>Suporte especializado</span>
+              </li>
+              <li>
+                <span className="benefit-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M12 2.5 20 6v5.5c0 5-3.4 8.8-8 10-4.6-1.2-8-5-8-10V6l8-3.5Z" />
+                    <path d="m8.5 12 2.2 2.2 4.8-5" />
+                  </svg>
+                </span>
+                <span>Estrategias personalizadas</span>
+              </li>
+              <li>
+                <span className="benefit-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M12 2.5 20 6v5.5c0 5-3.4 8.8-8 10-4.6-1.2-8-5-8-10V6l8-3.5Z" />
+                    <path d="m8.5 12 2.2 2.2 4.8-5" />
+                  </svg>
+                </span>
+                <span>Gestão Personalizada</span>
+              </li>
+            </ul>
           </div>
-          <PlanCheckout plans={plans} />
-          <p className="plans-note">As entregas de cada plano podem ser ajustadas às necessidades da sua empresa.</p>
+          <div className="plans-content">
+            <PlanCheckout plans={plans} />
+            <p className="plans-note">As entregas de cada plano podem ser ajustadas às necessidades da sua empresa.</p>
+          </div>
         </section>
 
         <section className="about-section" id="sobre">

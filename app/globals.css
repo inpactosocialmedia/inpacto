@@ -857,22 +857,68 @@ a {
 }
 
 .plans-section {
+  display: grid;
+  grid-template-columns: minmax(230px, .75fr) 2.25fr;
+  align-items: center;
+  gap: 38px;
   padding-top: 64px;
   padding-bottom: 72px;
 }
 
 .plans-heading {
-  max-width: 600px;
-  margin: 0 auto;
-  text-align: center;
+  max-width: 310px;
+  margin: 0;
+  text-align: left;
 }
 
 .plans-heading .red-rule {
-  margin-inline: auto;
+  margin-inline: 0;
 }
 
 .plans-heading > p {
   line-height: 1.6;
+}
+
+.plans-benefits {
+  display: grid;
+  gap: 13px;
+  margin: 26px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.plans-benefits li {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: #444;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.benefit-icon {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--red);
+  background: #fff1f1;
+}
+
+.benefit-icon svg {
+  width: 21px;
+  height: 21px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.plans-content {
+  min-width: 0;
 }
 
 .plans-grid {
@@ -880,7 +926,7 @@ a {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 22px;
   align-items: stretch;
-  margin-top: 34px;
+  margin-top: 0;
 }
 
 .plan-card {
@@ -1274,6 +1320,15 @@ a {
     max-width: 420px;
   }
 
+  .plans-section {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .plans-heading {
+    max-width: 520px;
+  }
+
   .about-section {
     grid-template-columns: .9fr 1fr;
     padding-inline: 24px;
@@ -1433,8 +1488,13 @@ a {
   }
 
   .plans-section {
+    grid-template-columns: 1fr;
     padding-top: 48px;
     padding-bottom: 56px;
+  }
+
+  .plans-heading {
+    max-width: 430px;
   }
 
   .plans-grid {
