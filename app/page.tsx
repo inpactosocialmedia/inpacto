@@ -228,7 +228,13 @@ function Arrow() {
 export default function Home() {
   return (
     <>
-      <section className="hero" id="inicio">
+      <section
+        className="hero"
+        id="inicio"
+        style={{
+          backgroundImage: `linear-gradient(90deg, rgba(7,7,7,.97) 0%, rgba(7,7,7,.82) 38%, rgba(7,7,7,.35) 72%, rgba(7,7,7,.12) 100%), url("${siteBasePath}/assets/inpacto-office.png")`,
+        }}
+      >
         <header className="site-header">
           <div className="header-inner page-width">
             <BrandMark />
@@ -310,7 +316,7 @@ export default function Home() {
           <div className="section-heading plans-heading">
             <span className="red-rule" />
             <h2>Planos para sua empresa</h2>
-            <p>Escolha o plano ideal para o seu negocio crescer ainda mais</p>
+            <p>Escolha o plano ideal para o seu negócio crescer ainda mais</p>
             <ul className="plans-benefits">
               <li>
                 <span className="benefit-icon" aria-hidden="true">
@@ -328,7 +334,7 @@ export default function Home() {
                     <path d="m8.5 12 2.2 2.2 4.8-5" />
                   </svg>
                 </span>
-                <span>Estrategias personalizadas</span>
+                <span>Estratégias personalizadas</span>
               </li>
               <li>
                 <span className="benefit-icon" aria-hidden="true">
@@ -348,7 +354,12 @@ export default function Home() {
         </section>
 
         <section className="about-section" id="sobre">
-          <div className="about-image" role="img" aria-label="Ambiente criativo da INPACTO" />
+          <div
+            className="about-image"
+            role="img"
+            aria-label="Ambiente criativo da INPACTO"
+            style={{ backgroundImage: `url("${siteBasePath}/assets/inpacto-office.png")` }}
+          />
           <div className="about-copy">
             <span className="red-rule" />
             <h2>Sobre a INPACTO</h2>
@@ -371,21 +382,39 @@ export default function Home() {
           <div className="testimonial">
             <div className="section-heading">
               <span className="red-rule" />
-              <h2>Marcas que crescem com a gente</h2>
-              <p>Boas parcerias também geram grandes resultados.</p>
+              <h2>O que nossos clientes dizem</h2>
+              <p>Confiança construída com proximidade e resultados.</p>
             </div>
-            <blockquote>
-              <span className="quote-mark" aria-hidden="true">“</span>
-              <div>
-                <p>
-                  A INPACTO entendeu nossa marca e transformou nossas ideias em
-                  conteúdo que realmente conecta com as pessoas.
-                </p>
-                <cite>Uma parceria feita para crescer</cite>
-              </div>
-            </blockquote>
+            <div className="testimonial-list">
+              <blockquote>
+                <span className="quote-mark" aria-hidden="true">“</span>
+                <div>
+                  <p>
+                    Conteúdo, estratégia e atendimento precisam caminhar juntos
+                    para construir uma presença digital consistente.
+                  </p>
+                  <cite>Nosso compromisso com cada cliente</cite>
+                </div>
+              </blockquote>
+              <blockquote>
+                <span className="quote-mark" aria-hidden="true">“</span>
+                <div>
+                  <p>
+                    Cada projeto começa com objetivos claros, comunicação próxima
+                    e decisões alinhadas à realidade do negócio.
+                  </p>
+                  <cite>Como trabalhamos na INPACTO</cite>
+                </div>
+              </blockquote>
+            </div>
           </div>
-          <div className="contact-card" id="contato">
+          <div
+            className="contact-card"
+            id="contato"
+            style={{
+              backgroundImage: `linear-gradient(90deg, rgba(12,12,12,.94), rgba(12,12,12,.58)), url("${siteBasePath}/assets/inpacto-office.png")`,
+            }}
+          >
             <span className="red-rule" />
             <h2>Pronto para impulsionar sua marca?</h2>
             <p>
@@ -424,6 +453,11 @@ export default function Home() {
             <h2>Vamos crescer juntos?</h2>
             <p>Conte para nós o que sua marca precisa.</p>
             <a className="footer-cta" href="#contato">Fale com a nossa equipe <Arrow /></a>
+            <div className="footer-social" aria-label="Redes sociais da INPACTO">
+              <a href="https://www.instagram.com/inpactosocialmedia/" target="_blank" rel="noreferrer" aria-label="Instagram da INPACTO">IG</a>
+              <a href="https://www.tiktok.com/@inpactosocialmedia" target="_blank" rel="noreferrer" aria-label="TikTok da INPACTO">TT</a>
+              <a href="https://www.linkedin.com/company/inpacto-social-media/" target="_blank" rel="noreferrer" aria-label="LinkedIn da INPACTO">IN</a>
+            </div>
           </div>
         </div>
         <div className="footer-bottom page-width">

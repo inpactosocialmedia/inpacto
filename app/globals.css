@@ -817,6 +817,17 @@ a {
   background: #fafafa;
 }
 
+.testimonial-list {
+  display: grid;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.testimonial-list blockquote {
+  margin: 0;
+  min-height: 150px;
+}
+
 .quote-mark {
   color: var(--red);
   font-size: 52px;
@@ -1270,6 +1281,31 @@ a {
   color: var(--red);
 }
 
+.footer-social {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 18px;
+}
+
+.footer-social a {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, .28);
+  border-radius: 50%;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+  transition: border-color .2s ease, background .2s ease;
+}
+
+.footer-social a:hover {
+  border-color: var(--red);
+  background: var(--red);
+}
+
 .footer-bottom {
   min-height: 58px;
   display: flex;
@@ -1569,6 +1605,10 @@ a {
 
   .testimonial blockquote {
     padding: 18px;
+  }
+
+  .testimonial-list blockquote {
+    min-height: 0;
   }
 
   .contact-card {
