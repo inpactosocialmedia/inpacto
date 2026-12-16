@@ -68,7 +68,7 @@ export default function PlanCheckout({ plans }: { plans: Plan[] }) {
                 setActiveDialog("details");
               }}
             >
-              Quero este plano <span aria-hidden="true">→</span>
+              Contratar plano <span aria-hidden="true">→</span>
             </button>
           </article>
         ))}

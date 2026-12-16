@@ -1,8 +1,5 @@
 import PlanCheckout, { type Plan } from "./components/PlanCheckout";
-import ProjectPortfolio, {
-  AboutPortfolioButton,
-  type PortfolioProject,
-} from "./components/ProjectPortfolio";
+import ProjectPortfolio, { type PortfolioProject } from "./components/ProjectPortfolio";
 
 type IconName = "growth" | "video" | "camera" | "megaphone" | "rocket" | "diamond";
 
@@ -23,14 +20,14 @@ const services: { title: string; description: string; icon: IconName }[] = [
     icon: "camera",
   },
   {
+    title: "Tráfego pago",
+    description: "Anúncios estratégicos para alcançar clientes e gerar oportunidades.",
+    icon: "megaphone",
+  },
+  {
     title: "Identidade visual",
     description: "Uma identidade consistente, forte e reconhecível.",
     icon: "diamond",
-  },
-  {
-    title: "Marketing digital",
-    description: "Mais visibilidade, clientes e oportunidades para crescer.",
-    icon: "megaphone",
   },
 ];
 
@@ -237,7 +234,7 @@ export default function Home() {
         className="hero"
         id="inicio"
         style={{
-          backgroundImage: `linear-gradient(90deg, rgba(7,7,7,.98) 0%, rgba(7,7,7,.78) 43%, rgba(7,7,7,.25) 76%, rgba(7,7,7,.08) 100%), url("${siteBasePath}/assets/inpacto-office.png")`,
+          backgroundImage: `linear-gradient(90deg, rgba(7,7,7,.96) 0%, rgba(7,7,7,.82) 39%, rgba(7,7,7,.32) 70%, rgba(7,7,7,.12) 100%), url("${siteBasePath}/assets/inpacto-office-wall.png")`,
         }}
       >
         <header className="site-header">
@@ -246,7 +243,7 @@ export default function Home() {
             <nav className="main-nav" aria-label="Navegação principal">
               <a className="active" href="#inicio">Início</a>
               <a href="#servicos">Serviços</a>
-              <a href="#portfolio">Portfólio</a>
+              <a href="#portfolio">Cases</a>
               <a href="#planos">Planos</a>
               <a href="#sobre">Sobre nós</a>
               <a href="#contato">Contato</a>
@@ -273,8 +270,8 @@ export default function Home() {
               <a className="button button-red" href="#contato">
                 Solicite um orçamento <Arrow />
               </a>
-              <a className="button button-outline" href="#servicos">
-                Conheça nossos serviços <span aria-hidden="true">›</span>
+              <a className="button button-outline" href="#portfolio">
+                Conheça nossos cases <span aria-hidden="true">›</span>
               </a>
             </div>
           </div>
@@ -285,39 +282,40 @@ export default function Home() {
       </section>
 
       <main>
-        <section className="services-section section page-width" id="servicos">
-          <div className="section-heading">
-            <span className="red-rule" />
-            <h2>Nossos serviços</h2>
-            <p>Soluções completas para impulsionar sua marca.</p>
-          </div>
-          <div className="service-grid">
-            {services.map((service) => (
-              <article className="service-card" key={service.title}>
-                <div className="service-icon"><Icon name={service.icon} /></div>
-                <h3>{service.title}</h3>
-                <p>{service.description}</p>
-              </article>
-            ))}
+        <section className="services-band" id="servicos" aria-label="Nossos serviços">
+          <div className="services-section page-width">
+            <h2 className="visually-hidden">Nossos serviços</h2>
+            <div className="service-grid">
+              {services.map((service) => (
+                <article className="service-card" key={service.title}>
+                  <div className="service-icon"><Icon name={service.icon} /></div>
+                  <h3>{service.title}</h3>
+                  <p>{service.description}</p>
+                </article>
+              ))}
+            </div>
           </div>
         </section>
 
-        <section className="portfolio-section section page-width" id="portfolio">
-          <div className="portfolio-intro">
-            <span className="red-rule" />
-            <h2>Cases reais de mercado</h2>
-            <p>Campanhas públicas, estratégias e resultados documentados.</p>
-            <p className="portfolio-note">
-              Exemplos de mercado que inspiram nossas estratégias; não representam projetos realizados pela INPACTO.
-            </p>
-            <a className="button button-dark" href="#contato">
-              Ver todos os cases <Arrow />
-            </a>
+        <section className="portfolio-band" id="portfolio">
+          <div className="portfolio-section section page-width">
+            <div className="portfolio-intro">
+              <span className="red-rule" />
+              <h2>Nossos cases</h2>
+              <p>Campanhas públicas e resultados documentados por suas fontes.</p>
+              <p className="portfolio-note">
+                Referências de mercado; não são projetos realizados pela INPACTO.
+              </p>
+              <a className="button button-outline-dark" href="#contato">
+                Vamos criar juntos <Arrow />
+              </a>
+            </div>
+            <ProjectPortfolio projects={projects} />
           </div>
-          <ProjectPortfolio projects={projects} />
         </section>
 
-        <section className="plans-section section page-width" id="planos">
+        <section className="plans-band" id="planos">
+          <div className="plans-section page-width">
           <div className="section-heading plans-heading">
             <span className="red-rule" />
             <h2>Planos para sua empresa</h2>
@@ -356,83 +354,64 @@ export default function Home() {
             <PlanCheckout plans={plans} />
             <p className="plans-note">As entregas de cada plano podem ser ajustadas às necessidades da sua empresa.</p>
           </div>
+          </div>
         </section>
 
-        <section className="about-section" id="sobre">
-          <div
-            className="about-image"
-            role="img"
-            aria-label="Ambiente criativo da INPACTO"
-            style={{ backgroundImage: `url("${siteBasePath}/assets/inpacto-office.png")` }}
-          />
-          <div className="about-copy">
-            <span className="red-rule" />
-            <h2>Sobre a INPACTO</h2>
-            <p>
-              Somos uma agência de Social Media apaixonada por inovação,
-              criatividade e resultados. Nosso propósito é ajudar marcas a se
-              destacarem no digital, conectando pessoas, gerando valor e
-              impulsionando negócios.
-            </p>
-            <AboutPortfolioButton projects={projects} />
+        <section className="testimonials-band">
+          <div className="closing-section page-width">
+            <div className="testimonial">
+              <div className="section-heading">
+                <span className="red-rule" />
+                <h2>Uma parceria de confiança</h2>
+                <p>O cuidado e a estratégia que colocamos em cada projeto.</p>
+              </div>
+              <div className="testimonial-list">
+                <article className="testimonial-card">
+                  <div className="testimonial-avatar" aria-hidden="true">IN</div>
+                  <div className="testimonial-copy">
+                    <p>
+                      Estratégia clara, comunicação próxima e conteúdo pensado para
+                      fortalecer a presença da marca.
+                    </p>
+                    <cite>Compromisso INPACTO</cite>
+                  </div>
+                </article>
+                <article className="testimonial-card">
+                  <div className="testimonial-avatar" aria-hidden="true">IN</div>
+                  <div className="testimonial-copy">
+                    <p>
+                      Planejamento e acompanhamento constantes para que cada ação
+                      tenha um propósito.
+                    </p>
+                    <cite>Nosso jeito de trabalhar</cite>
+                  </div>
+                </article>
+              </div>
+            </div>
           </div>
-          <ul className="values-list">
-            <li><Icon name="rocket" /><span>Estratégia<br />personalizada</span></li>
-            <li><Icon name="diamond" /><span>Criatividade<br />que conecta</span></li>
-            <li><Icon name="growth" /><span>Resultados<br />com propósito</span></li>
-          </ul>
         </section>
-
-        <section className="closing-section section page-width">
-          <div className="testimonial">
-            <div className="section-heading">
-              <span className="red-rule" />
-              <h2>O que nossos clientes dizem</h2>
-              <p>Confiança construída com proximidade e resultados.</p>
-            </div>
-            <div className="testimonial-list">
-              <blockquote>
-                <span className="quote-mark" aria-hidden="true">“</span>
-                <div>
-                  <p>
-                    Conteúdo, estratégia e atendimento precisam caminhar juntos
-                    para construir uma presença digital consistente.
-                  </p>
-                  <cite>Nosso compromisso com cada cliente</cite>
-                </div>
-              </blockquote>
-              <blockquote>
-                <span className="quote-mark" aria-hidden="true">“</span>
-                <div>
-                  <p>
-                    Cada projeto começa com objetivos claros, comunicação próxima
-                    e decisões alinhadas à realidade do negócio.
-                  </p>
-                  <cite>Como trabalhamos na INPACTO</cite>
-                </div>
-              </blockquote>
-            </div>
-          </div>
+        <section className="contact-band" id="contato">
           <div
             className="contact-card"
-            id="contato"
             style={{
-              backgroundImage: `linear-gradient(90deg, rgba(12,12,12,.94), rgba(12,12,12,.58)), url("${siteBasePath}/assets/inpacto-office.png")`,
+              backgroundImage: `linear-gradient(90deg, rgba(12,12,12,.94), rgba(12,12,12,.55)), url("${siteBasePath}/assets/inpacto-office-wall.png")`,
             }}
           >
-            <span className="red-rule" />
-            <h2>Pronto para impulsionar sua marca?</h2>
-            <p>
-              Vamos conversar sobre seus objetivos e descobrir como sua marca
-              pode crescer no digital.
-            </p>
+            <div className="contact-copy">
+              <span className="red-rule" />
+              <h2>Pronto para levar sua marca ao próximo nível?</h2>
+              <p>
+                Vamos conversar sobre seus objetivos e descobrir como sua marca
+                pode crescer no digital.
+              </p>
+            </div>
             <a
               className="button button-red"
               href="https://wa.me/?text=Ol%C3%A1%2C%20quero%20conhecer%20os%20servi%C3%A7os%20da%20INPACTO%20Social%20Media."
               target="_blank"
               rel="noreferrer"
             >
-              <span aria-hidden="true">◉</span> Fale com a gente pelo WhatsApp <Arrow />
+              <span aria-hidden="true">◉</span> Solicitar um orçamento <Arrow />
             </a>
           </div>
         </section>
@@ -440,7 +419,7 @@ export default function Home() {
 
       <footer className="site-footer">
         <div className="footer-main page-width">
-          <div className="footer-brand">
+          <div className="footer-brand" id="sobre">
             <BrandMark footer />
             <p>Conectando marcas, criando oportunidades e gerando impacto no digital.</p>
           </div>
@@ -449,7 +428,7 @@ export default function Home() {
             <nav aria-label="Navegação do rodapé">
               <a href="#inicio">Início</a>
               <a href="#servicos">Serviços</a>
-              <a href="#portfolio">Portfólio</a>
+              <a href="#portfolio">Cases</a>
               <a href="#planos">Planos</a>
               <a href="#sobre">Sobre nós</a>
             </nav>
@@ -459,9 +438,15 @@ export default function Home() {
             <p>Conte para nós o que sua marca precisa.</p>
             <a className="footer-cta" href="#contato">Fale com a nossa equipe <Arrow /></a>
             <div className="footer-social" aria-label="Redes sociais da INPACTO">
-              <a href="https://www.instagram.com/inpactosocialmedia/" target="_blank" rel="noreferrer" aria-label="Instagram da INPACTO">IG</a>
-              <a href="https://www.tiktok.com/@inpactosocialmedia" target="_blank" rel="noreferrer" aria-label="TikTok da INPACTO">TT</a>
-              <a href="https://www.linkedin.com/company/inpacto-social-media/" target="_blank" rel="noreferrer" aria-label="LinkedIn da INPACTO">IN</a>
+              <a href="https://www.instagram.com/inpactosocialmedia/" target="_blank" rel="noreferrer" aria-label="Instagram da INPACTO">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r=".7" /></svg>
+              </a>
+              <a href="https://www.tiktok.com/@inpactosocialmedia" target="_blank" rel="noreferrer" aria-label="TikTok da INPACTO">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v11.2a4.2 4.2 0 1 1-3.2-4.1" /><path d="M14 3c.4 2.8 2.1 4.5 5 4.8" /></svg>
+              </a>
+              <a href="https://www.linkedin.com/company/inpacto-social-media/" target="_blank" rel="noreferrer" aria-label="LinkedIn da INPACTO">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9v10M5 5v.1M10 19v-6a4 4 0 0 1 8 0v6M10 10v9" /></svg>
+              </a>
             </div>
           </div>
         </div>
