@@ -23,6 +23,11 @@ const services: { title: string; description: string; icon: IconName }[] = [
     icon: "camera",
   },
   {
+    title: "Identidade visual",
+    description: "Uma identidade consistente, forte e reconhecível.",
+    icon: "diamond",
+  },
+  {
     title: "Marketing digital",
     description: "Mais visibilidade, clientes e oportunidades para crescer.",
     icon: "megaphone",
@@ -306,7 +311,7 @@ export default function Home() {
               Exemplos de mercado que inspiram nossas estratégias; não representam projetos realizados pela INPACTO.
             </p>
             <a className="button button-dark" href="#contato">
-              Vamos criar juntos <Arrow />
+              Ver todos os cases <Arrow />
             </a>
           </div>
           <ProjectPortfolio projects={projects} />
