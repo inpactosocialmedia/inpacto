@@ -1,4 +1,8 @@
 import PlanCheckout, { type Plan } from "./components/PlanCheckout";
+import ProjectPortfolio, {
+  AboutPortfolioButton,
+  type PortfolioProject,
+} from "./components/ProjectPortfolio";
 
 type IconName = "growth" | "video" | "camera" | "megaphone" | "rocket" | "diamond";
 
@@ -22,6 +26,89 @@ const services: { title: string; description: string; icon: IconName }[] = [
     title: "Marketing digital",
     description: "Mais visibilidade, clientes e oportunidades para crescer.",
     icon: "megaphone",
+  },
+];
+
+const projects: PortfolioProject[] = [
+  {
+    title: "Rock in Rio: conteúdo que gera vendas",
+    category: "Campanha no TikTok",
+    company: "Coca-Cola",
+    companyUrl: "https://www.coca-cola.com/br/pt",
+    sourceUrl: "https://ads.tiktok.com/business/en/inspiration/coca-cola-mais-vendas-rock-in-rio",
+    image:
+      "https://lf-tt4b.tiktokcdn.com/obj/i18nblog/tt4b_cms/en-US/tipdilz7wysq-2TpE4zf5bQqvVJz42c7MdE.png",
+    logo:
+      "https://lf-tt4b.tiktokcdn.com/obj/i18nblog/tt4b_cms/en-US/tipdilz7wysq-7n00nAipxuo14SKUNg1igk.jpg",
+    metric: "+6,9% em vendas incrementais",
+    work:
+      "Para o Rock in Rio, a Coca-Cola publicou e impulsionou 236 conteúdos com trends, humor e criadores. A estratégia combinou formatos TopView, Top Feed e In-Feed Ads.",
+    transformation:
+      "O estudo Sales Lift citado no case reportou aumento incremental de 6,9% nas vendas da marca durante a campanha e mais de 730 milhões de visualizações nos conteúdos.",
+  },
+  {
+    title: "A força da comunidade #Beautytok",
+    category: "Beleza e creators",
+    company: "L’Oréal Brasil",
+    companyUrl: "https://www.loreal.com/pt-br/brazil/",
+    sourceUrl: "https://ads.tiktok.com/business/en/inspiration/loreal-beautytok-topview",
+    image:
+      "https://lf-tt4b.tiktokcdn.com/obj/i18nblog/tt4b_cms/en-US/tipdilz7wysq-51I5XNoWUHFOgsByGrLjR0.jpg",
+    logo:
+      "https://lf-tt4b.tiktokcdn.com/obj/i18nblog/tt4b_cms/en-US/tipdilz7wysq-7tIgDDKNbOpeLV4oPkCga0.png",
+    metric: "+43% em vendas incrementais no Brasil",
+    work:
+      "A marca co-criou vídeos nativos com creators para a comunidade #Beautytok e combinou Spark Ads, TopView e anúncios In-Feed, levando o público a lojas de e-commerce parceiras.",
+    transformation:
+      "O estudo Causal Impact reportou aumento incremental de 43% nas vendas dos produtos anunciados no Brasil durante a campanha. O case também mediu resultados em outros sete mercados.",
+  },
+  {
+    title: "Dia dos Namorados: da descoberta à compra",
+    category: "Campanha sazonal",
+    company: "Natura",
+    companyUrl: "https://www.natura.com.br/",
+    sourceUrl: "https://ads.tiktok.com/business/en/inspiration/natura-dia-dos-namorados-unified-lift",
+    image:
+      "https://lf-tt4b.tiktokcdn.com/obj/i18nblog/tt4b_cms/en-US/tipdilz7wysq-4CkZIkfy8Bss6pHBVCvhEW.jpg",
+    logo:
+      "https://lf-tt4b.tiktokcdn.com/obj/i18nblog/tt4b_cms/en-US/tipdilz7wysq-35QdViUdjfveYVoe44VuoD.jpg",
+    metric: "+11,35% em vendas incrementais",
+    work:
+      "Para lançar a linha Humor no Dia dos Namorados, a Natura ativou a hashtag #NamoradosNatura, conteúdo Spark Ads, um cupom exclusivo e TopView com Gesture Ads.",
+    transformation:
+      "O estudo Unified Lift reportou +11,35% em vendas incrementais: +14,39% no site e +9,27% no aplicativo. O estudo também indicou aumento em compradores e ticket médio.",
+  },
+  {
+    title: "Black Friday de skincare no TikTok",
+    category: "Beleza e e-commerce",
+    company: "Creamy",
+    companyUrl: "https://www.creamy.com.br/",
+    sourceUrl: "https://ads.tiktok.com/business/en/inspiration/creamy-full-funnel-black-friday",
+    image:
+      "https://lf-tt4b.tiktokcdn.com/obj/i18nblog/tt4b_cms/en-US/tipdilz7wysq-dRJ1s2csEIsAzWxKutl0t.png",
+    logo:
+      "https://lf-tt4b.tiktokcdn.com/obj/i18nblog/tt4b_cms/en-US/tipdilz7wysq-3e79E35O1rinNlEzaPSvEO.png",
+    metric: "+13% em vendas incrementais",
+    work:
+      "Na Black Friday, a Creamy combinou conteúdo contínuo com In-Feed Ads, Top Feed, TopView, Video Shopping Ads, ofertas e otimização de conversões para o site.",
+    transformation:
+      "O estudo combinado de Brand Lift e Conversion Lift reportou +13% em vendas incrementais. O ROAS ficou 46% acima da média dos meses anteriores de 2023.",
+  },
+  {
+    title: "Rebranding: nova identidade, mais vendas",
+    category: "Rebranding e mídia",
+    company: "Pepsi",
+    companyUrl: "https://www.pepsi.com/",
+    sourceUrl: "https://ads.tiktok.com/business/en/inspiration/pepsi-rebranding-sales-lift",
+    image:
+      "https://lf-tt4b.tiktokcdn.com/obj/i18nblog/tt4b_cms/en-US/tipdilz7wysq-1ZpgEb0ePlbLpandQJGR1F.jpg",
+    logo:
+      "https://lf-tt4b.tiktokcdn.com/obj/i18nblog/tt4b_cms/en-US/tipdilz7wysq-3d2JzK1lzuRyycpZ9bjN9R.jpg",
+    metric: "+2,5% em vendas incrementais",
+    work:
+      "A campanha de rebranding no Brasil combinou TikTok Pulse, Top Feed e In-Feed Ads com conteúdos do embaixador Marcos Mion e criativos produzidos por parceiros do TikTok Creative Exchange. A fonte identifica a Ampfy como a agência responsável pela estratégia e execução.",
+    transformation:
+      "O estudo Nielsen Sales Lift reportou +2,5% em vendas incrementais, enquanto o Brand Lift apontou +14,2 pontos em Ad Recall. Os indicadores foram medidos para essa campanha de sete semanas, não como crescimento anual da Pepsi.",
   },
 ];
 
@@ -207,36 +294,16 @@ export default function Home() {
         <section className="portfolio-section section page-width" id="portfolio">
           <div className="portfolio-intro">
             <span className="red-rule" />
-            <h2>Estratégia que vira presença</h2>
-            <p>
-              Cada projeto recebe planejamento, acompanhamento e execução alinhados aos objetivos da sua marca.
+            <h2>Cases reais de mercado</h2>
+            <p>Campanhas públicas, estratégias e resultados documentados.</p>
+            <p className="portfolio-note">
+              Exemplos de mercado que inspiram nossas estratégias; não representam projetos realizados pela INPACTO.
             </p>
             <a className="button button-dark" href="#contato">
-              Conheça a INPACTO <Arrow />
+              Vamos criar juntos <Arrow />
             </a>
           </div>
-          <div className="credibility-grid" aria-label="Diferenciais da INPACTO">
-            <article>
-              <span>01</span>
-              <h3>Estratégia sob medida</h3>
-              <p>Conteúdo planejado para o público, o momento e os objetivos da sua empresa.</p>
-            </article>
-            <article>
-              <span>02</span>
-              <h3>Execução consistente</h3>
-              <p>Calendário organizado, produção cuidadosa e presença regular nas redes sociais.</p>
-            </article>
-            <article>
-              <span>03</span>
-              <h3>Acompanhamento próximo</h3>
-              <p>Comunicação clara, ajustes contínuos e decisões alinhadas com a sua equipe.</p>
-            </article>
-            <article>
-              <span>04</span>
-              <h3>Decisões por dados</h3>
-              <p>Relatórios de desempenho para entender o que funciona e melhorar os próximos resultados.</p>
-            </article>
-          </div>
+          <ProjectPortfolio projects={projects} />
         </section>
 
         <section className="plans-section section page-width" id="planos">
@@ -263,9 +330,7 @@ export default function Home() {
               destacarem no digital, conectando pessoas, gerando valor e
               impulsionando negócios.
             </p>
-            <a className="button button-dark about-portfolio-trigger" href="#contato">
-              Solicite uma proposta <span aria-hidden="true">→</span>
-            </a>
+            <AboutPortfolioButton projects={projects} />
           </div>
           <ul className="values-list">
             <li><Icon name="rocket" /><span>Estratégia<br />personalizada</span></li>
@@ -278,19 +343,19 @@ export default function Home() {
           <div className="testimonial">
             <div className="section-heading">
               <span className="red-rule" />
-              <h2>Compromisso com o seu crescimento</h2>
-              <p>Uma parceria construída com clareza, cuidado e propósito.</p>
+              <h2>Marcas que crescem com a gente</h2>
+              <p>Boas parcerias também geram grandes resultados.</p>
             </div>
-            <div className="commitment-card">
-              <span className="quote-mark" aria-hidden="true">✓</span>
+            <blockquote>
+              <span className="quote-mark" aria-hidden="true">“</span>
               <div>
                 <p>
-                  Estratégia personalizada, entrega transparente e foco em fortalecer
-                  a presença digital da sua marca.
+                  A INPACTO entendeu nossa marca e transformou nossas ideias em
+                  conteúdo que realmente conecta com as pessoas.
                 </p>
-                <span className="commitment-label">Nosso compromisso com cada cliente</span>
+                <cite>Uma parceria feita para crescer</cite>
               </div>
-            </div>
+            </blockquote>
           </div>
           <div className="contact-card" id="contato">
             <span className="red-rule" />
