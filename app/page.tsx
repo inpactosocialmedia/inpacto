@@ -237,7 +237,7 @@ export default function Home() {
         className="hero"
         id="inicio"
         style={{
-          backgroundImage: `linear-gradient(90deg, rgba(7,7,7,.97) 0%, rgba(7,7,7,.82) 38%, rgba(7,7,7,.35) 72%, rgba(7,7,7,.12) 100%), url("${siteBasePath}/assets/inpacto-office.png")`,
+          backgroundImage: `linear-gradient(90deg, rgba(7,7,7,.98) 0%, rgba(7,7,7,.78) 43%, rgba(7,7,7,.25) 76%, rgba(7,7,7,.08) 100%), url("${siteBasePath}/assets/inpacto-office.png")`,
         }}
       >
         <header className="site-header">

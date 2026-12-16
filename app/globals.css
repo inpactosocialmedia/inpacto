@@ -47,7 +47,7 @@ a {
 
 .hero {
   position: relative;
-  min-height: 620px;
+  min-height: 700px;
   color: #fff;
   overflow: hidden;
   background-color: #111;
@@ -67,7 +67,7 @@ a {
 }
 
 .header-inner {
-  height: 88px;
+  height: 84px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -158,25 +158,25 @@ a {
 }
 
 .hero-content {
-  min-height: 532px;
+  min-height: 616px;
   display: flex;
   align-items: center;
   position: relative;
-  padding-top: 188px;
-  padding-bottom: 34px;
+  padding-top: 132px;
+  padding-bottom: 42px;
 }
 
 .hero-copy {
-  max-width: 555px;
+  max-width: 590px;
   padding-top: 5px;
 }
 
 .eyebrow {
   text-transform: uppercase;
   letter-spacing: .23em;
-  font-size: 12px;
+  font-size: 11px;
   font-weight: 700;
-  margin: 0 0 18px;
+  margin: 0 0 20px;
 }
 
 .eyebrow i {
@@ -190,12 +190,12 @@ a {
 }
 
 .hero h1 {
-  max-width: 560px;
+  max-width: 590px;
   margin: 0;
-  font-size: clamp(48px, 6vw, 80px);
-  line-height: .99;
-  letter-spacing: -.055em;
-  font-weight: 700;
+  font-size: clamp(52px, 5.8vw, 76px);
+  line-height: 1;
+  letter-spacing: -.06em;
+  font-weight: 800;
 }
 
 .hero h1 span {
@@ -203,8 +203,8 @@ a {
 }
 
 .hero-description {
-  max-width: 400px;
-  margin: 23px 0 29px;
+  max-width: 470px;
+  margin: 24px 0 30px;
   color: rgba(255, 255, 255, .88);
   font-size: 17px;
   line-height: 1.58;
@@ -309,13 +309,13 @@ a {
 .service-grid {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 18px;
+  gap: 14px;
   margin-top: 28px;
 }
 
 .service-card {
-  min-height: 190px;
-  padding: 23px 20px 20px;
+  min-height: 205px;
+  padding: 26px 18px 22px;
   text-align: center;
   background: linear-gradient(145deg, #fafafa, #f3f3f3);
   border: 1px solid #ededed;
@@ -366,8 +366,8 @@ a {
   grid-template-columns: minmax(190px, .75fr) 2.25fr;
   align-content: center;
   align-items: center;
-  gap: 30px;
-  padding-block: 72px;
+  gap: 34px;
+  padding-block: 82px;
 }
 
 .portfolio-intro .button {
@@ -803,7 +803,7 @@ a {
   grid-template-columns: 1fr 1fr;
   align-items: center;
   gap: clamp(30px, 7vw, 90px);
-  padding-block: 72px;
+  padding-block: 82px;
 }
 
 .testimonial blockquote {
@@ -849,8 +849,8 @@ a {
 }
 
 .contact-card {
-  min-height: 250px;
-  padding: 34px 38px;
+  min-height: 270px;
+  padding: 38px 42px;
   color: #fff;
   border-radius: 14px;
   background-color: #171717;
@@ -879,7 +879,7 @@ a {
   grid-template-columns: minmax(230px, .75fr) 2.25fr;
   align-items: start;
   gap: 38px;
-  padding: 54px 38px 58px;
+  padding: 58px 38px 62px;
   border-radius: 16px;
   color: #fff;
   background:
@@ -1361,7 +1361,7 @@ a {
   }
 
   .hero {
-    min-height: 100vh;
+    min-height: 680px;
   }
 
   .hero-content {
