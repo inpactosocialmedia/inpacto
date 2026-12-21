@@ -39,7 +39,7 @@ export function Header() {
           width={2172}
           height={724}
           priority
-          sizes="220px"
+          sizes="380px"
         />
       </a>
       <nav className="desktop-nav" aria-label="Navegação principal">

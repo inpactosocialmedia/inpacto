@@ -18,7 +18,7 @@ export function Footer() {
               alt="INPACTO"
               width={2172}
               height={724}
-              sizes="260px"
+              sizes="380px"
             />
           </a>
           <p>Estratégia, criatividade e performance para marcas prontas para crescer.</p>
