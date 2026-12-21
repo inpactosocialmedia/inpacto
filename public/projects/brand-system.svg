@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#d9d9d3"/>
+  <rect x="58" y="58" width="1084" height="684" rx="2" fill="#f5f5ef"/>
+  <text x="112" y="138" fill="#111" font-family="Arial" font-size="34" font-weight="700">FORMA / 01</text>
+  <circle cx="915" cy="380" r="250" fill="#c6ff45"/>
+  <rect x="645" y="130" width="270" height="500" fill="#111"/>
+  <text x="690" y="390" fill="#fff" font-family="Arial" font-size="110" font-weight="700" transform="rotate(-90 690 390)">IDENTIDADE</text>
+  <rect x="112" y="640" width="430" height="3" fill="#111"/>
+  <text x="112" y="690" fill="#111" font-family="Arial" font-size="23">SISTEMA VISUAL / ESTRATÉGIA / 2026</text>
+</svg>

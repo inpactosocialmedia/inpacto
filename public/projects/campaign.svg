@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <rect width="800" height="1000" fill="#111"/>
+  <rect x="54" y="54" width="692" height="892" fill="#202020" stroke="#444"/>
+  <circle cx="400" cy="410" r="245" fill="#c6ff45"/>
+  <circle cx="400" cy="410" r="150" fill="#111"/>
+  <text x="400" y="390" fill="#c6ff45" font-family="Arial" font-size="88" font-weight="800" text-anchor="middle">MOVE</text>
+  <text x="400" y="470" fill="#fff" font-family="Arial" font-size="35" text-anchor="middle">CAMPANHA DIGITAL</text>
+  <rect x="54" y="780" width="692" height="166" fill="#f1f1eb"/>
+  <text x="95" y="856" fill="#111" font-family="Arial" font-size="28" font-weight="700">CONEXÃO EM PRIMEIRO PLANO</text>
+  <text x="95" y="900" fill="#555" font-family="Arial" font-size="20">SOCIAL MEDIA / CONTEÚDO</text>
+</svg>
