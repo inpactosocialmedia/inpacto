@@ -14,6 +14,9 @@ export const metadata: Metadata = {
   description:
     "Agência especializada em Social Media, gestão de tráfego pago e estratégias de marketing digital.",
   keywords: ["marketing digital", "social media", "tráfego pago", "estratégia digital", "INPACTO"],
+  icons: {
+    icon: "/inpacto/assets/icon.ico",
+  },
   openGraph: {
     title: "INPACTO — Estratégia que gera impacto",
     description:
