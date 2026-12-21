@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import { Menu, X } from "lucide-react";
 
 const links = [
@@ -32,7 +33,14 @@ export function Header() {
   return (
     <header className={`header ${scrolled ? "header-scrolled" : ""}`}>
       <a className="logo" href="#inicio" aria-label="INPACTO — início">
-        INPACTO<span>.</span>
+        <Image
+          src="/inpacto/assets/logo.png"
+          alt="INPACTO"
+          width={2172}
+          height={724}
+          priority
+          sizes="220px"
+        />
       </a>
       <nav className="desktop-nav" aria-label="Navegação principal">
         {links.map(([label, href]) => (

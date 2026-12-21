@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { ArrowUpRight, Camera, Mail, MessageCircle } from "lucide-react";
 
 export function Footer() {
@@ -11,7 +12,15 @@ export function Footer() {
     <footer className="footer">
       <div className="container footer-top">
         <div>
-          <a className="logo footer-logo" href="#inicio">INPACTO<span>.</span></a>
+          <a className="logo footer-logo" href="#inicio" aria-label="INPACTO — início">
+            <Image
+              src="/inpacto/assets/logo.png"
+              alt="INPACTO"
+              width={2172}
+              height={724}
+              sizes="260px"
+            />
+          </a>
           <p>Estratégia, criatividade e performance para marcas prontas para crescer.</p>
         </div>
         <nav aria-label="Navegação do rodapé">
